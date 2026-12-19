@@ -1,0 +1,32 @@
+a = [10, 20, 30, 20]
+
+# Add elements
+a.append(40)
+a.extend([50, 60])
+a.insert(1, 15)
+print("After adding:", a)
+
+# Remove elements
+a.remove(20)
+a.pop()
+print("After removing:", a)
+
+# Find elements
+print("Index:", a.index(30))
+print("Count:", a.count(20))
+
+# Sorting
+a.sort()
+print("Sorted:", a)
+
+# Reverse
+a.reverse()
+print("Reversed:", a)
+
+# Copy
+b = a.copy()
+print("Copied:", b)
+
+# Clear
+a.clear()
+print("Cleared:", a)
